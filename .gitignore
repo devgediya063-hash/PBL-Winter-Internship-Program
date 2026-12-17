@@ -1,0 +1,27 @@
+# Dataset directory & all CSV files (excluded to stay under GitHub's 100 MB limit)
+dataset/*
+!dataset/.gitkeep
+*.csv
+
+# Local SQLite prediction history database
+artifacts/*.db
+artifacts/*.db-journal
+artifacts/*.db-wal
+
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Streamlit secrets & OS metadata
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
